@@ -37,5 +37,5 @@ Update 3 changed some text in the About page.
 Update 3 also added this column.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-[[Home|Home]] * [[
+[[Home|Home]] * [[Old changelogs for the 32-bit version|Old-32-Bit-Changelogs]]
  
