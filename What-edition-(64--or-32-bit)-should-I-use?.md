@@ -6,9 +6,11 @@ First, let's explain the difference between 32-bit and 64-bit. Basically, with 3
 
 However, 64-bit Windows comes at a cost, and that cost is that programs written for 32-bit Windows are placed in a different folder, (Program Files x86 on 64-bit Windows; Program Files on 32-bit,) from the programs written for 64-bit Windows, (regular Program Files on 64-bit Windows,) when installed on 64-bit Windows because of something called WOW64, or, Windows On Windows (although the Windows Vista for Dummies book says that WOW64 isn't the same thing as the old WOW from older Windows, probably because the old WOW allowed 16-bit software to run on 32-bit Windows.)
 
+I recommend reading up more about WOW64 because it does a lot more than just a different install folder.
+
 
 ***
-Now that that's been explained, let's move on to talk about why there needs to be two separate editions of the App Launcher. You may have already tried running the 64-bit version on a 32-bit Windows installation and assumed that any 64-bit software would work on your computer because mine does. Thing is, it doesn't work that way in real life. Usually, 32-bit Windows can**not** run 64-bit software, although 64-bit Windows **can** run both 32-bit and 64-bit software. The reason for that is WOW64, which I talked about above.
+Now that that's been explained, let's move on to talk about why there needs to be two separate editions of the App Launcher. You may have already tried running the 64-bit version on a 32-bit Windows installation and assumed that any 64-bit software would work on your computer because mine does. Thing is, it doesn't work that way in real life. Usually, 32-bit Windows can**not** run 64-bit software, although 64-bit Windows **can** run both 32-bit and 64-bit software. The reason for that is WOW64, which I talked about above. The reason the 64-bit version of the App Launcher can run on the 32-bit version is because both versions are built for 32-bit Windows; the main difference is that the 32-bit edition looks in "Program Files" while the 64-bit edition looks in "Program Files (x86);"
 
 
 
