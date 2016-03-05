@@ -17,7 +17,7 @@ The reason the 64-bit version of the App Launcher can run on the 32-bit version 
 
 ***
 
-I was going to put the entire 32-bit vs 64-bit editions page on here, but, because it's getting so long as it is, I decided to put it on its own page, linked here.
+I was going to put the entire 32-bit vs 64-bit editions page on here, but, because it's getting so long as it is, I decided to [[put it on its own page|How-do-I-figure-out-whether-my-computer-is-32-bit-or-64-bit?]].
 
 
 
