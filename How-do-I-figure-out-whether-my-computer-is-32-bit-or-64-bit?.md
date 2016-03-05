@@ -1,1 +1,1 @@
-text
+Now that you know the [[difference between 32- and 64-bit software on Windows|What-edition-(64--or-32-bit)-should-I-use?]], 
