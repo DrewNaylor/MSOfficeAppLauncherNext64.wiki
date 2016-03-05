@@ -1,0 +1,1 @@
+If you're like any ordinary user, you're probably asking yourself, "Should I use the 64-bit edition, or the 32-bit edition?" Fear not, because I'll help you figure out which version to use!
