@@ -8,4 +8,15 @@ However, 64-bit Windows comes at a cost, and that cost is that programs written 
 
 
 ***
-Now that that's been explained, let's move on to talk about why there needs to be two separate 
+Now that that's been explained, let's move on to talk about why there needs to be two separate editions of the App Launcher. You may have already tried running the 64-bit version on a 32-bit Windows installation and assumed that any 64-bit software would work on your computer because mine does. Thing is, it doesn't work that way in real life. Usually, 32-bit Windows can**not** run 64-bit software, although 64-bit Windows **can** run both 32-bit and 64-bit software. The reason for that is WOW64, which I talked about above.
+
+
+
+
+
+
+
+
+
+
+
