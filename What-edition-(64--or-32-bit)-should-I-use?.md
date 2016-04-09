@@ -2,7 +2,9 @@ If you're like any ordinary user, you're probably asking yourself, "Should I use
 
 
 ***
-First, let's explain the difference between 32-bit and 64-bit. Basically, with 32-bit, the computer's processor can address 32 **bits** of data at a time, whereas with 64-bit, the processor can address 64 **bits** at a time. In the real world, this means that a 32-bit version of Windows cannot address more than about 3.5-4 GB of RAM, while 64-bit Windows can address more than 4 GB of RAM, leading to (potentially) better performance.
+First, you should probably read [[this Microsoft article|http://windows.microsoft.com/en-us/windows/32-bit-and-64-bit-windows#1TC=windows-7]] and come back here to read the rest of this page.
+
+(Hopefully you understand the Microsoft article because it's presented better than I originally wrote. Now on with the regular text!) 
 
 However, 64-bit Windows comes at a cost, and that cost is that programs written for 32-bit Windows are placed in a different folder, (Program Files x86 on 64-bit Windows; Program Files on 32-bit,) from the programs written for 64-bit Windows, (regular Program Files on 64-bit Windows,) when installed on 64-bit Windows because of something called WOW64, or, Windows On Windows (although the Windows Vista for Dummies book says that WOW64 isn't the same thing as the old WOW from older Windows, probably because the old WOW allowed 16-bit software to run on 32-bit Windows.)
 
